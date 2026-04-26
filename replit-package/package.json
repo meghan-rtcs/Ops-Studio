@@ -1,0 +1,17 @@
+{
+  "name": "rtcs-workflow-builder",
+  "version": "1.0.0",
+  "description": "RTCS — transcript → workflow + SOP builder",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.32.1",
+    "express": "^4.19.2"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
